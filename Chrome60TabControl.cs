@@ -2136,7 +2136,7 @@ namespace Chrome60Tabs
                 get
                 {
                     var tab = Tab;
-                    if tab == null) return AccessibleStates.Invisible;
+                    if (tab == null) return AccessibleStates.Invisible;
 
                     var state = AccessibleStates.Selectable;
                     if (!tab.Enabled) state |= AccessibleStates.Unavailable;
